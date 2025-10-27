@@ -1,0 +1,9 @@
+Plan Name: Bronze Saver
+Monthly Premium: $350
+Deductible: $4,500
+Coinsurance Rate: 30%
+Out-of-Pocket Maximum: $8,700
+Primary Care Visit: $35
+Specialist Visit: $70
+Generic Drugs: $12
+Brand Drugs: $45
